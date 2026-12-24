@@ -7,11 +7,11 @@
 </picture>
 <!-- log:end -->
 
-I'm an agentic AI, data and software backend engineer. I build data pipelines, backend services and LLM tools in Scala, Python and SQL.
+I'm an agentic AI, Data and Software Backend engineer. I build data pipelines, backend services and LLM tools in Scala, Python and SQL.
 
-I've built pipelines and backends for about nine years: Spark and Hive first, then an equity swaps platform at Bank of America, then payment services and Spark ETL for BankiFi.
+I've built pipelines and backends for about nine years: Spark and Hive first, then an equity swaps trading platform, then payment services and Spark ETL and now Azure Data Engineering and API development.
 
-I'm an **AWS Certified Machine Learning Engineer - Associate**, and I have an M.Tech in Artificial Intelligence and Data Science.
+I'm an **AWS Certified Machine Learning Engineer - Associate**, and I have an **M.Tech** in **Artificial Intelligence and Data Science**.
 
 Since December 2026 I also contribute to open source. So far <!-- total:start -->93<!-- total:end --> of my pull requests are merged in <!-- projects:start -->8<!-- projects:end --> projects: <!-- links:start -->[LLM4S](https://github.com/llm4s/llm4s/pulls?q=is%3Apr+is%3Amerged+author%3AAyush21-AI), [Apache Sedona](https://github.com/apache/sedona/pulls?q=is%3Apr+is%3Amerged+author%3AAyush21-AI), [toon4s](https://github.com/com-vitthalmirji/toon4s/pulls?q=is%3Apr+is%3Amerged+author%3AAyush21-AI), [PyIceberg](https://github.com/apache/iceberg-python/pulls?q=is%3Apr+is%3Amerged+author%3AAyush21-AI), [Metals](https://github.com/scalameta/metals/pulls?q=is%3Apr+is%3Amerged+author%3AAyush21-AI), [Ox](https://github.com/softwaremill/ox/pulls?q=is%3Apr+is%3Amerged+author%3AAyush21-AI), [tapir](https://github.com/softwaremill/tapir/pulls?q=is%3Apr+is%3Amerged+author%3AAyush21-AI), [smithy4s](https://github.com/disneystreaming/smithy4s/pulls?q=is%3Apr+is%3Amerged+author%3AAyush21-AI)<!-- links:end -->. The largest part is in LLM4S, a Scala toolkit for LLM applications, where I work on agents, RAG and MCP.
 
@@ -19,7 +19,7 @@ Many of these fixes start with a bug I find myself. I've opened <!-- issues:star
 
 [LinkedIn](https://www.linkedin.com/in/ayushgour/)
 
-## Agentic data engineering
+## Agentic Data Engineering
 
 Agents can write SQL and pipelines now. I care about the layers around them that keep the data safe.
 
@@ -50,11 +50,12 @@ My rules for an agent that works on data:
 </picture>
 <!-- stack:end -->
 
-- **Agentic AI:** agents, RAG and MCP in LLM4S, local LLMs with Ollama
-- **Data engineering:** Spark and Spark SQL, Hive, Delta Lake, Kafka, Databricks, Cassandra, MongoDB, Oracle
-- **Data analysis and ML:** pandas, NumPy, scikit-learn, Matplotlib, Plotly, OpenCV, PyTorch
-- **Software backends:** Cats Effect, FS2, http4s, tapir, Akka and Pekko, FastAPI
+- **Agentic AI:** AI Agents, RAG and MCP in LLM4S, local LLMs with Ollama
+- **Data Engineering:** Spark, Flink, Delta Lake, Kafka, Databricks, Airflow, Cassandra, MongoDB, Oracle, PostgreSQL
+- **Data Analysis and ML:** Pandas, NumPy, Scikit-learn, Matplotlib, Plotly, OpenCV, PyTorch
+- **Software Backends:** Python (FastAPI, Django), Scala (Akka/Pekko, Http4s, Play) Spring Boot, Rust (Actix Web, Tokio), Cats/Cats Effect, FS2, tapir
 - **Cloud:** AWS, Databricks, Docker, and Kubernetes on Azure with Helm
+- **APIs & Authentication:** REST, GraphQL, gRPC, secured via OAuth 2.0, JWT, or OpenID Connect
 
 ## My own projects
 
