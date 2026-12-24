@@ -13,7 +13,7 @@ I've built pipelines and backends for about nine years: Spark and Hive first, th
 
 I'm an **AWS Certified Machine Learning Engineer - Associate**, and I have an **M.Tech** in **Artificial Intelligence and Data Science**.
 
-Since December 2026 I also contribute to open source. So far <!-- total:start -->93<!-- total:end --> of my pull requests are merged in <!-- projects:start -->8<!-- projects:end --> projects: <!-- links:start -->[LLM4S](https://github.com/llm4s/llm4s/pulls?q=is%3Apr+is%3Amerged+author%3AAyush21-AI), [Apache Sedona](https://github.com/apache/sedona/pulls?q=is%3Apr+is%3Amerged+author%3AAyush21-AI), [toon4s](https://github.com/com-vitthalmirji/toon4s/pulls?q=is%3Apr+is%3Amerged+author%3AAyush21-AI), [PyIceberg](https://github.com/apache/iceberg-python/pulls?q=is%3Apr+is%3Amerged+author%3AAyush21-AI), [Metals](https://github.com/scalameta/metals/pulls?q=is%3Apr+is%3Amerged+author%3AAyush21-AI), [Ox](https://github.com/softwaremill/ox/pulls?q=is%3Apr+is%3Amerged+author%3AAyush21-AI), [tapir](https://github.com/softwaremill/tapir/pulls?q=is%3Apr+is%3Amerged+author%3AAyush21-AI), [smithy4s](https://github.com/disneystreaming/smithy4s/pulls?q=is%3Apr+is%3Amerged+author%3AAyush21-AI)<!-- links:end -->. The largest part is in LLM4S, a Scala toolkit for LLM applications, where I work on agents, RAG and MCP.
+Since December 2026 I also contribute to open source. So far <!-- total:start -->100+<!-- total:end --> of my pull requests are merged in <!-- projects:start -->8<!-- projects:end --> projects: <!-- links:start -->[LLM4S](https://github.com/llm4s/llm4s/pulls?q=is%3Apr+is%3Amerged+author%3AAyush21-AI), [Apache Sedona](https://github.com/apache/sedona/pulls?q=is%3Apr+is%3Amerged+author%3AAyush21-AI), [toon4s](https://github.com/com-vitthalmirji/toon4s/pulls?q=is%3Apr+is%3Amerged+author%3AAyush21-AI), [PyIceberg](https://github.com/apache/iceberg-python/pulls?q=is%3Apr+is%3Amerged+author%3AAyush21-AI), [Metals](https://github.com/scalameta/metals/pulls?q=is%3Apr+is%3Amerged+author%3AAyush21-AI), [Ox](https://github.com/softwaremill/ox/pulls?q=is%3Apr+is%3Amerged+author%3AAyush21-AI), [tapir](https://github.com/softwaremill/tapir/pulls?q=is%3Apr+is%3Amerged+author%3AAyush21-AI), [smithy4s](https://github.com/disneystreaming/smithy4s/pulls?q=is%3Apr+is%3Amerged+author%3AAyush21-AI)<!-- links:end -->. The largest part is in LLM4S, a Scala toolkit for LLM applications, where I work on agents, RAG and MCP.
 
 Many of these fixes start with a bug I find myself. I've opened <!-- issues:start -->60<!-- issues:end --> issues in the same time, and <!-- resolved:start -->45<!-- resolved:end --> of them are resolved.
 
@@ -21,7 +21,7 @@ Many of these fixes start with a bug I find myself. I've opened <!-- issues:star
 
 ## Agentic Data Engineering
 
-Agents can write SQL and pipelines now. I care about the layers around them that keep the data safe.
+AI Agents can write SQL and pipelines now. I care about the layers around them that keep the data safe.
 
 | Layer | What I've worked on |
 | --- | --- |
