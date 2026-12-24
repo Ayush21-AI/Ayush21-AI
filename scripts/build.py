@@ -1,4 +1,4 @@
-"""Draws the pictures of the README and updates its numbers. Runs every night, needs only Python.
+"""Draws the pictures of the README and updates its numbers. Runs every hour, needs only Python.
 
     python scripts/build.py               reads the numbers from GitHub
     python scripts/build.py data.json     reads them from a file that holds what fetch() returns

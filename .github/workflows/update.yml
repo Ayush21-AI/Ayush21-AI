@@ -2,7 +2,7 @@ name: Update the profile
 
 on:
   schedule:
-    - cron: "23 1 * * *"
+    - cron: "23 * * * *"
   workflow_dispatch:
 
 permissions:
